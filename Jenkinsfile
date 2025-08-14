@@ -2,7 +2,7 @@ pipeline {
     agent any
 
     environment {
-        DEPLOY_DIR = "/var/www/sample-node-app"
+        DEPLOY_DIR = "/var/www/html/sample-node-app"
         NODE_HOME = "/usr/bin" // Adjust if Node is installed in a different path
         PATH = "${env.NODE_HOME}:${env.PATH}"
     }
@@ -10,7 +10,7 @@ pipeline {
     stages {
         stage('Clone Repository') {
             steps {
-                git 'https://github.com/YOUR_USERNAME/sample-jenkins-nodejs.git'
+                git 'https://github.com/akashS-addweb/terraform_with_ansible.git'
             }
         }
 
